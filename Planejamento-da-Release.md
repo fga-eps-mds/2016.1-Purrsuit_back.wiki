@@ -44,3 +44,4 @@ Algumas atividades ocorrem com frequência determinada durante a release, cada u
 
 ### Custo do Projeto
 
+O valor orçado para a release foi de **R$ 8.320,80**. Mais detalhes sobre os custos do projeto, veja em [EVM](EVM).
