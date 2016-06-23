@@ -18,7 +18,10 @@
 
 [Planejamento da Release](Planejamento-da-Release)
 
+[Documento de Gamificação](A-Gamificação)
+
 ***
+
 **Acompanhamento da _Release 02_**
 
 [Acompanhamento das Sprints - Provisório](Acompanhamento-das-Sprints)
