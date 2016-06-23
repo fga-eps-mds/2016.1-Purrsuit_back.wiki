@@ -1,22 +1,37 @@
 [Home] (Bem-Vindo-a-Wiki-do-PurrSuit)
 
-###### Acompanhamento do Projeto
+##### Acompanhamento do Projeto
 
 ***
 
-####### Dados da _Release 01_ 
+##### Dados da _Release 01_ 
 
 [Wiki da Release 01](http://lappis.unb.br/redmine/projects/grupo-6-purrsuit-deputado-stalker/wiki/Plano_de_Gerenciamento_do_Projeto)
 
 ***
 
-####### Acompanhamento da _Release 02_
+##### Visão Geral da _Release 02_
+
+[A equipe](Equipe)
 
 [Backlog do Produto](Backlog-do-Produto)
 
 [Planejamento da Release](Planejamento-da-Release)
 
-[Acompanhamento das Sprints](Acompanhamento-das-Sprints)
+***
+**Acompanhamento da _Release 02_**
+
+[Acompanhamento das Sprints - Provisório](Acompanhamento-das-Sprints)
+
+* [Sprint 1](Sprint-1)
+
+* [Sprint 2](Sprint-2)
+
+* [Sprint 3](Sprint-3)
+
+* [Sprint 4](Sprint-4)
+
+* [Sprint 5](Sprint-5)
 
 [Quadro de Conhecimento](Quadro-de-Conhecimento)
 
@@ -24,4 +39,8 @@
 
 [Release Burndown](Release-Burndown)
 
-[Sprints Burndown](Sprints-Burndown)
+***
+
+[_Post Mortem_](Post-Mortem)
+
+[Apresentação]
