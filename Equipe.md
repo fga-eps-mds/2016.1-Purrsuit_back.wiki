@@ -1,8 +1,5 @@
 ## A Equipe responsável pelo PurrSuit
 
-***
-
-
 |Integrante   |Disciplina|E-mail           		  |WhatsApp	  |Github	    |
 |:---:|:-----:|:--------:|:----:|:-----:|
 |Indiara Duarte |MDS 		 |indiara96d@gmail.com|	(61) 98169-6533	          |[@inddiara](https://github.com/inddiara)|
