@@ -1,7 +1,7 @@
 ## A Equipe responsável pelo PurrSuit
 
-|Integrante   |Disciplina|E-mail           		  |WhatsApp	  |Github	    |
-|:---:|:-----:|:--------:|:----:|:-----:|
+|Integrante   |Disciplina|E-mail           		  |WhatsApp	 |Github	    |
+|:---:|:-----:|:------:|:----:|:-----:|
 |Indiara Duarte |MDS 		 |indiara96d@gmail.com|	(61) 98169-6533	          |[@inddiara](https://github.com/inddiara)|
 |Tulio Coelho  |MDS 		 |tulioopc@gmail.com  |(61) 99827-5959               |[@tulioc](https://github.com/tulioc) |
 |Matheus de Oliveira |MDS 		 |matheus_oliveira30@hotmail.com  |(61) 98108-6802  |[@MFire30](https://github.com/MFire30) |
