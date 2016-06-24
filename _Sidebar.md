@@ -24,7 +24,7 @@
 
 **Acompanhamento da _Release 02_**
 
-[Acompanhamento das Sprints - Provisório](Acompanhamento-das-Sprints)
+[Acompanhamento das Sprints](Acompanhamento-das-Sprints)
 
 * [Sprint 2](Sprint-2)
 
@@ -35,8 +35,6 @@
 * [Sprint 5](Sprint-5)
 
 * [Sprint 6](Sprint-6)
-
-[Quadro de Conhecimento](Quadro-de-Conhecimento)
 
 [EVM](EVM)
 
