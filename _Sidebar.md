@@ -32,9 +32,9 @@
 
 * [Sprint 4](Sprint-4)
 
-* [Sprint 6](Sprint-6)
-
 * [Sprint 5](Sprint-5)
+
+* [Sprint 6](Sprint-6)
 
 [Quadro de Conhecimento](Quadro-de-Conhecimento)
 
