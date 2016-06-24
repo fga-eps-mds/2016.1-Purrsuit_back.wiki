@@ -26,15 +26,15 @@
 
 [Acompanhamento das Sprints](Acompanhamento-das-Sprints)
 
-* [Sprint 2](Sprint-2)
+* [Burndown - Sprint 2](Sprint-2)
 
-* [Sprint 3](Sprint-3)
+* [Burndown - Sprint 3](Sprint-3)
 
-* [Sprint 4](Sprint-4)
+* [Burndown - Sprint 4](Sprint-4)
 
-* [Sprint 5](Sprint-5)
+* [Burndown - Sprint 5](Sprint-5)
 
-* [Sprint 6](Sprint-6)
+* [Burndown - Sprint 6](Sprint-6)
 
 [EVM](EVM)
 
