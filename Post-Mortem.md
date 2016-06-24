@@ -30,7 +30,21 @@
 
 **Lições aprendidas (positivas):**
 
+- Conhecer pessoas com habilidades diferentes auxilia na disseminação do conhecimento
+
+- A gerência se tornou mais efetiva ao utilizar a metodologia ágil
+
+- Os gráficos auxiliaram a manter uma transparência na equipe
+
+- Acompanhar o desenvolvimento da equipe nos conhecimentos envolvidos no projeto auxiliou na divisão das duplas
+
 **Lições aprendidas (negativas):**
+
+- Dificuldade em solucionar as dificuldades que a equipe apresentava (em especial, testes)
+
+- Redução do escopo comprometeu seriamente a ideia inicial do projeto
+
+- É melhor pensar pequeno e ir expandindo do que pensar grande e ter que contrair
 
 ****
 
