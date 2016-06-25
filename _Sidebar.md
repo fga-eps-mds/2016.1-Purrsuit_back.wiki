@@ -44,4 +44,4 @@
 
 [_Post Mortem_](Post-Mortem)
 
-[Apresentação]
+[Apresentação](https://docs.google.com/presentation/d/1KALZvvtLVweX-7gE0Sf7nzj0v9WUFhIatjaU3FaeYBM/edit?usp=sharing)
